@@ -1,0 +1,20 @@
+# Gizli bilgi
+kaggle.json
+.kaggle/
+.env
+
+# Veri ve model
+celeba_data/
+*.zip
+*.pth
+*.pt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+.idea/
+.vscode/
+.DS_Store
